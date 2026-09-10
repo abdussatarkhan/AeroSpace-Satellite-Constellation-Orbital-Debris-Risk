@@ -1,0 +1,6 @@
+entity_type,total_records,mean_miss_distance_m,p95_collision_probability,anomaly_count
+Broadband Gateway Sat,234,54.04,103.36,23
+Earth Observation Sat,248,53.51,109.69,19
+IoT Relay Orbiter,231,52.13,102.59,30
+Intersat Laser Node,242,49.86,101.98,23
+Propulsion Tug,245,51.4,103.2,21
